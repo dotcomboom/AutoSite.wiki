@@ -1,1 +1,1 @@
-Welcome to the AutoSite XL wiki! 
+Welcome to the AutoSite documentation.
