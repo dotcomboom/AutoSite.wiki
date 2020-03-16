@@ -1,1 +1,1 @@
-Welcome to the AutoSite documentation.
+Welcome to the AutoSite wiki.
