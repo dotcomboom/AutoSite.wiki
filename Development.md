@@ -27,4 +27,5 @@ Apricot, AutoSite Core, and AutoSite all presently target *.NET Framework 2.0*.
 ## Assembly information and version scheme
 - Version numbers are stored in the Assembly Version fields and are displayed by AutoSite and AutoSite Core.
 - For Release Candidate releases, the Description field is presently used. These are also displayed, following the version number.
+
 ![](https://vansire.is-ne.at/g6d6Je.png)
