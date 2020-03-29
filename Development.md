@@ -24,6 +24,6 @@ Additionally, the `Documentation` folder at present stores some very rough, inco
 As of writing, AutoSite is compiled and written with Visual Basic 2008 Express Edition. Although it will certainly build in modern Visual Studio, 2008 is used for its lower resource usage and generally higher stability.
 
 ## Assembly information and version scheme
-![](https://vansire.is-ne.at/g6d6Je)
+![](https://vansire.is-ne.at/g6d6Je.png)
 - Version numbers are stored in the Assembly Version fields and are displayed by AutoSite and AutoSite Core.
 - For Release Candidate releases, the Description field is presently used. These are also displayed, following the version number.
