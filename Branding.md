@@ -21,3 +21,6 @@ Branding materials will be kept on this page.
 
 ![](https://vansire.is-ne.at/SMgtNv.png)
 ![](https://raw.githubusercontent.com/dotcomboom/AutoSite/master/AutoSite/dist/Assets/70x70Logo.png)
+
+## Typeface
+![Segoe UI](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/SegoeUI_SP.svg/220px-SegoeUI_SP.svg.png)
