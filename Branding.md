@@ -24,3 +24,5 @@ Branding materials will be kept on this page.
 
 ## Typeface
 ![Segoe UI](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/SegoeUI_SP.svg/220px-SegoeUI_SP.svg.png)
+
+*Implementation note: Systems that do not have Segoe UI installed (i.e. versions before Windows 7) currently use a generic sans-serif font as a fallback. This behavior is internal Winforms stuff.*
