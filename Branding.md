@@ -1,9 +1,9 @@
 Branding materials will be kept on this page.
 
 ## Primary color
-[#2D7C9A](https://colors.matdoes.dev/color/2D7C9A)
-
 ![#2D7C9A](https://vansire.is-ne.at/981xjX.png)
+
+[#2D7C9A](https://colors.matdoes.dev/color/2D7C9A)
 ## Logos
 ### Original
 *credit to [mariteaux](https://github.com/mariteaux)*
@@ -25,4 +25,4 @@ Branding materials will be kept on this page.
 ## Typeface
 ![Segoe UI](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/SegoeUI_SP.svg/220px-SegoeUI_SP.svg.png)
 
-*Implementation note: Systems that do not have Segoe UI installed (i.e. versions before Windows 7) currently use a generic sans-serif font as a fallback. This behavior is internal Winforms stuff.*
+*Implementation note: Systems that do not have Segoe UI installed (i.e. versions before Windows Vista) currently use a generic sans-serif font as a fallback. This behavior is internal Winforms stuff.*
