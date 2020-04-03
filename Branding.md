@@ -10,7 +10,7 @@ Branding materials will be kept on this page.
 
 ![](http://dotcomboom.somnolescent.net/autosite/legacy/guide/images/logo.png)
 ### Silhouettes
-*Used for Windows 10 manifest, displayed on the #2D7C9A background*
+*Used for [Windows 10 manifest](https://github.com/dotcomboom/AutoSite/blob/master/AutoSite/dist/AutoSite.VisualElementsManifest.xml), displayed on the #2D7C9A background*
 
 `150x150`
 
