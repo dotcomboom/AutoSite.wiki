@@ -15,11 +15,9 @@ Branding materials will be kept on this page.
 `150x150`
 
 ![](https://vansire.is-ne.at/p58IJt.png)
-
 ![](https://raw.githubusercontent.com/dotcomboom/AutoSite/master/AutoSite/dist/Assets/150x150Logo.png)
 
 `70x70`
 
 ![](https://vansire.is-ne.at/SMgtNv.png)
-
 ![](https://raw.githubusercontent.com/dotcomboom/AutoSite/master/AutoSite/dist/Assets/70x70Logo.png)
