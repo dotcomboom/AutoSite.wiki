@@ -1,0 +1,25 @@
+Branding materials will be kept on this page.
+
+## Primary color
+[#2D7C9A](https://colors.matdoes.dev/color/2D7C9A)
+
+![#2D7C9A](https://vansire.is-ne.at/981xjX.png)
+## Logos
+### Original
+*credit to [mariteaux](https://github.com/mariteaux)*
+
+![](http://dotcomboom.somnolescent.net/autosite/legacy/guide/images/logo.png)
+### Silhouettes
+*Used for Windows 10 manifest, displayed on the #2D7C9A background*
+
+`150x150`
+
+![](https://vansire.is-ne.at/p58IJt.png)
+
+![](https://raw.githubusercontent.com/dotcomboom/AutoSite/master/AutoSite/dist/Assets/150x150Logo.png)
+
+`70x70`
+
+![](https://vansire.is-ne.at/SMgtNv.png)
+
+![](https://raw.githubusercontent.com/dotcomboom/AutoSite/master/AutoSite/dist/Assets/70x70Logo.png)
