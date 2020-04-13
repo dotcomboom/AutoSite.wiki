@@ -1,3 +1,1 @@
-Pre RC3: `<span>&#91;</span>#root#]`
-
-`$[#root#]`
+`<span>&#91;</span>#root#]`
