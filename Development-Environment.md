@@ -20,7 +20,7 @@ The above references can be obtained from their respective sources or a prebuilt
 - `Apricot.dll` (product of building the Apricot project): Used by AutoSite and AutoSite Core
 
 ## Visual Studio and .NET Framework
-As of writing, AutoSite is built and written with *Visual Basic 2008 Express Edition*, though it should build in any version of Visual Studio since. Visual Basic 2008 is used primarily for its more responsive Winforms designer and lighter footprint.
+As of writing, AutoSite is built and written with *Visual Basic 2010 Express Edition*, though it should build in any version of Visual Studio since.
 
 Apricot, AutoSite Core, and AutoSite all presently target *.NET Framework 2.0*.
 
