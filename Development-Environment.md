@@ -13,7 +13,6 @@ Additionally, the `Documentation` folder at present stores some very rough, inco
 ## References
 - [`CommonMark.dll`](https://github.com/Knagis/CommonMark.NET): Used by Apricot (and in turn, AutoSite and AutoSite Core) for Markdown support
 - [`FastColoredTextBox.dll`](https://www.codeproject.com/Articles/161871/Fast-Colored-TextBox-for-syntax-highlighting-2) ([alt](https://github.com/PavelTorgashov/FastColoredTextBox)): Used by AutoSite, for the editor
-- `Interop.Shell32.dll`: Used by AutoSite (as of RC releases, whether it will be included in the future is tentative) for the Packs feature (References `Shell32.dll` in your Windows install)
 
 The above references can be obtained from their respective sources, though they have been included in the repository for the sake of convenience.
 
