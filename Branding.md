@@ -8,7 +8,7 @@ Branding materials will be kept on this page.
 ### Original
 *credit to [mariteaux](https://github.com/mariteaux)*
 
-![](http://dotcomboom.somnolescent.net/autosite/legacy/guide/images/logo.png)
+![](http://dotcomboom.somnolescent.net/archives/v3/autosite/legacy/guide/images/logo.png)
 ### Silhouettes
 *Used for [Windows 10 manifest](https://github.com/dotcomboom/AutoSite/blob/master/AutoSite/dist/AutoSite.VisualElementsManifest.xml), displayed on the #2D7C9A background*
 
