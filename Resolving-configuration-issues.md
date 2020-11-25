@@ -6,6 +6,6 @@
 
 - 2000/XP: Delete `C:\Documents and Settings\[username]\Local Settings\AutoSite`
 - Post-XP: Delete `%localappdata%\AutoSite`
-   - Command-line method: `rmdir /s /q %localappdata%\AutoSite`
+   - Command-line method: `rmdir /s %localappdata%\AutoSite`
 
 Starting the program again will remake it.
