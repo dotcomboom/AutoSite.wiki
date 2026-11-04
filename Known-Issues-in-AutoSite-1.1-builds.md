@@ -1,5 +1,6 @@
 This is a 'living' document to keep track of what needs to be (or should be) fixed before the 1.1 release candidate.
 
+Before RC:
 - Sanitary build does not work properly.
   - This is due to a rework of the behavior of the command.
   - Some changed files are not properly updated.
@@ -16,13 +17,14 @@ This is a 'living' document to keep track of what needs to be (or should be) fix
 - Incomplete "Build changes automatically" feature.
   - Potentially useful, though breaks with cloud storage.
   - Need to test this more rigorously if it'll make it to the next release.
+
+Before 1.1 final:
 - Form Inspector is visible without unlocking it.
   - Consider removing, I don't know if it's that useful for debugging anymore.
 - Quickstart looks improper on higher resolution monitors.
 - Build new sample site version.
 
-Nice to haves (not needed, but while I'm at it):
-
+Nice to haves, none strictly essential, but ideas I'd like to see:
 - Options for editor toolbar to be relocated to the Editor pane again.
   - Less mouse distance and more familiar to previous versions.
 - Operating system support - see [#93](https://github.com/dotcomboom/AutoSite/issues/93)
