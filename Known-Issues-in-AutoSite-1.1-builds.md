@@ -39,3 +39,5 @@ Nice to haves (not needed, but while I'm at it):
 - Basic page lookups based on conditionals in Apricot.
   - Syntax isn't set in stone for anything like this.
   - Use cases: navigation menus, blog post abstracts, galleries.
+- Tab management improvements. 
+  - Dragging tabs, contextual menu, close button in an easier to access spot, some basic expected stuff.
