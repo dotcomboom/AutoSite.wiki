@@ -19,6 +19,7 @@ This is a 'living' document to keep track of what needs to be (or should be) fix
 - Form Inspector is visible without unlocking it.
   - Consider removing, I don't know if it's that useful for debugging anymore.
 - Quickstart looks improper on higher resolution monitors.
+- Build new sample site version.
 
 Nice to haves (not needed, but while I'm at it):
 
@@ -41,3 +42,4 @@ Nice to haves (not needed, but while I'm at it):
   - Use cases: navigation menus, blog post abstracts, galleries.
 - Tab management improvements. 
   - Dragging tabs, contextual menu, close button in an easier to access spot, some basic expected stuff.
+- HTML Help build of manual.
