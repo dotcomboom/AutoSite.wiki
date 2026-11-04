@@ -28,6 +28,7 @@ Nice to haves, none strictly essential, but ideas I'd like to see:
 - Options for editor toolbar to be relocated to the Editor pane again.
   - Less mouse distance and more familiar to previous versions.
 - Operating system support - see [#93](https://github.com/dotcomboom/AutoSite/issues/93)
+  - In lieu of this, better ways to refer people to the Python CLI.
 - Project-wide table view.
   - Populated on build, allows users to quickly replace content of attributes or add new ones on pages.
   - Same vein as Log and Attribute Map.
