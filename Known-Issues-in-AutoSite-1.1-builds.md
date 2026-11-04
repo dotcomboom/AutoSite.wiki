@@ -28,7 +28,6 @@ Nice to haves (not needed, but while I'm at it):
 - Project-wide table view.
   - Populated on build, allows users to quickly replace content of attributes or add new ones on pages.
   - Same vein as Log and Attribute Map.
-- Operating system support - see [#93](https://github.com/dotcomboom/AutoSite/issues/93)
 - More modern code editor.
 - Builds with a modern web engine for the Preview pane.
   - Unfortunately many features are somewhat coupled to the WebBrowser API, so this is non-trivial.
